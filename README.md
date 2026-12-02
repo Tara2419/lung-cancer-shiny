@@ -11,3 +11,17 @@ I built an interactive R Shiny app to explore a lung cancer dataset from Kaggle.
 ## Analysis
 
 I cleaned the data in R and used descriptive statistics and visualizations to explore smoking history, tumour size, cancer stage, treatment type, and recorded survival duration. The analyses were exploratory and designed to describe patterns in the dataset.
+## Public demo
+
+The original coursework used a dataset from Kaggle. This public Shiny demo generates synthetic data on startup and contains no real patient records. The plots and summary statistics illustrate the app’s features.
+
+## Run locally
+
+1. Download this repository as a ZIP file and extract it.
+2. Install the required R packages if needed:
+
+   ```r
+   install.packages(c("shiny", "ggplot2"))
+   ```
+
+3. Open `app.R` in RStudio and click **Run App**.
