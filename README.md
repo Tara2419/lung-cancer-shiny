@@ -14,7 +14,7 @@ I cleaned the data in R and used descriptive statistics and visualizations to ex
 ## Public demo
 
 The original coursework used a dataset from Kaggle. This public Shiny demo generates synthetic data on startup and contains no real patient records. The plots and summary statistics illustrate the app’s features.
-
+![R Shiny demo showing a scatter plot and summary statistics using synthetic data](./shiny-demo.png)
 ## Run locally
 
 1. Download this repository as a ZIP file and extract it.
